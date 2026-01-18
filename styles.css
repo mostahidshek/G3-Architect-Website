@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.parent{
+  width: 700px;
+  height: 300px;
+  background-color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.child{
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  border-radius: 50%;
+}
