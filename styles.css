@@ -4,6 +4,7 @@
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  text-transform: capitalize;
 }
 /* *{
   margin: 0;
@@ -70,9 +71,38 @@
   font-weight: 600;
   border: none;
   border-radius: 8px;
+  text-transform: capitalize;
+}
+main{
+  max-width: 1440px;
+  margin: 0 auto;
+}
+main > section{
+  margin-top: 140px;
 }
 .banner-img{
   width: 100%;
+}
+.teams{
+  align-items: center;
+  /* text-align: center; */
+}
+.teams-image{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 24px;
+}
+.teams-features{
+  width: 530px;
+  margin-left: 70px;
+}
+#guick-list{
+  color: gray;
+  font-weight: 500;
+}
+.feature-title{
+  font-size: 2.5rem;
+  font-weight: 700;
 }
 @media screen and (max-width:576px) {
   .navbar, .navbar-links{
