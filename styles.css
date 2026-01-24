@@ -73,6 +73,9 @@
   border-radius: 8px;
   text-transform: capitalize;
 }
+.text-primary{
+  color: #ff900e;
+}
 main{
   max-width: 1440px;
   margin: 0 auto;
@@ -95,17 +98,38 @@ main > section{
 .teams-features{
   width: 530px;
   margin-left: 70px;
+  display: flex;
 }
-#guick-list{
+#guick-list, .text-gray{
   color: gray;
   font-weight: 500;
 }
-.feature-title{
+.our-container{
+  margin-left: 130px;
+  max-width: 530px;
+}
+.section-title{
   font-size: 2.5rem;
   font-weight: 700;
 }
 @media screen and (max-width:576px) {
-  .navbar, .navbar-links{
+  .navbar,
+  .navbar-links,
+  .teams{
     flex-direction: column;
+  }
+  .teams-image{
+    grid-template-columns: repeat(1,1fr);
+  }
+  .our-container{
+    margin-left: 25px;
+  }
+}
+@media screen and (min-width:576px) and (max-width:992) {
+  .teams{
+    flex-direction: column;
+  }
+  .our-container{
+    margin:20px auto;
   }
 }
